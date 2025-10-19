@@ -27,12 +27,14 @@ Follow these steps to deploy this privacy policy page using GitHub Pages:
 ### Step 2: Upload Files
 
 1. Clone your repository locally:
+
    ```bash
    git clone https://github.com/YOUR_USERNAME/giftasy-privacy-policy.git
    cd giftasy-privacy-policy
    ```
 
 2. Copy the files from this project:
+
    - `privacy-policy.html`
    - `README.md`
 
@@ -57,6 +59,7 @@ Follow these steps to deploy this privacy policy page using GitHub Pages:
 ### Step 4: Access Your Live Site
 
 After a few minutes, your privacy policy will be live at:
+
 ```
 https://YOUR_USERNAME.github.io/giftasy-privacy-policy/
 ```
@@ -94,4 +97,4 @@ For questions about this privacy policy or the Giftasy DM Automation app, contac
 
 ---
 
-*This privacy policy is effective as of October 16, 2025*
+_This privacy policy is effective as of October 16, 2025_
